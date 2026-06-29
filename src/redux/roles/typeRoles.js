@@ -1,0 +1,3 @@
+export const SEND_REQUEST_ROLE = "SEND_REQUEST_ROLE";
+export const GET_ROLE_SUCCESS = "GET_ROLE_SUCCESS";
+export const GET_ROLE_ERROR = "GET_ROLE_ERROR";
